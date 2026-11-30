@@ -1,0 +1,16 @@
+{
+  "name": "farmer-advisor-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root workspace convenience scripts for Farmer Advisor frontend and backend",
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n API,WEB -c green,cyan \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "start": "concurrently -n API,WEB -c green,cyan \"npm --prefix backend start\" \"npm --prefix frontend run preview\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

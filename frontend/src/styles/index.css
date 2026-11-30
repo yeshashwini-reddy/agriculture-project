@@ -1,0 +1,32 @@
+/* Purpose: Global Tailwind CSS entry point and lightweight accessible animations for Farmer Advisor. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-size: 18px;
+  }
+
+  body {
+    @apply bg-cream-100 text-agri-900 font-sans leading-relaxed;
+    overflow-x: hidden;
+  }
+
+  button,
+  a {
+    @apply focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-agri-700;
+  }
+}
+
+.touch-target {
+  min-height: 48px;
+  min-width: 48px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-pulse-ring,
+  .animate-wave-bar {
+    animation: none !important;
+  }
+}

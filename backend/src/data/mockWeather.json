@@ -1,0 +1,94 @@
+{
+  "default": {
+    "temperatureC": 29,
+    "humidityPercent": 78,
+    "recentRainfallMm": 14,
+    "windSpeedKmh": 11,
+    "windDirection": "South-West",
+    "upcomingRainChance": 65,
+    "upcomingRainMm": 8,
+    "condition": "humid_clouds",
+    "shortForecast": {
+      "en": "Warm and humid with light rain likely in the next 24 hours.",
+      "te": "వాతావరణం వెచ్చగా, తేమగా ఉండి రాబోయే 24 గంటల్లో తేలికపాటి వర్షం పడే అవకాశం ఉంది.",
+      "hi": "मौसम गर्म और नम है, अगले 24 घंटों में हल्की बारिश की संभावना है।"
+    }
+  },
+  "overrides": {
+    "khammam": {
+      "temperatureC": 30,
+      "humidityPercent": 82,
+      "recentRainfallMm": 18,
+      "windSpeedKmh": 12,
+      "windDirection": "South-East",
+      "upcomingRainChance": 70,
+      "upcomingRainMm": 12,
+      "condition": "rain_likely",
+      "shortForecast": {
+        "en": "High humidity after recent showers; more light rain possible tomorrow.",
+        "te": "ఇటీవలి వర్షాల వల్ల తేమ ఎక్కువగా ఉంది; రేపు తేలికపాటి వర్షం కురిసే అవకాశం ఉంది.",
+        "hi": "हाल की बारिश से नमी अधिक है; कल हल्की बारिश की संभावना है।"
+      }
+    },
+    "warangal": {
+      "temperatureC": 28,
+      "humidityPercent": 79,
+      "recentRainfallMm": 16,
+      "windSpeedKmh": 10,
+      "windDirection": "South-West",
+      "upcomingRainChance": 60,
+      "upcomingRainMm": 7,
+      "condition": "humid_clouds",
+      "shortForecast": {
+        "en": "Partly cloudy and humid following recent rain; moderate breeze.",
+        "te": "ఇటీవలి వర్షం తర్వాత మేఘావృతంగా, తేమగా ఉంది; మోస్తరు గాలులు వీస్తున్నాయి.",
+        "hi": "हाल की बारिश के बाद बादल और नमी बनी हुई है; हल्की हवा चल रही है।"
+      }
+    },
+    "guntur": {
+      "temperatureC": 31,
+      "humidityPercent": 74,
+      "recentRainfallMm": 9,
+      "windSpeedKmh": 15,
+      "windDirection": "East",
+      "upcomingRainChance": 55,
+      "upcomingRainMm": 6,
+      "condition": "breezy_humid",
+      "shortForecast": {
+        "en": "Warm coastal breeze with humid air and scattered clouds.",
+        "te": "వెచ్చని వాతావరణంతో తూర్పు గాలులు మరియు అక్కడక్కడా మేఘాలు ఉన్నాయి.",
+        "hi": "गर्म और नम मौसम के साथ हल्की पूर्वी हवा और बादल छाए हैं।"
+      }
+    },
+    "ananthapuramu": {
+      "temperatureC": 33,
+      "humidityPercent": 52,
+      "recentRainfallMm": 2,
+      "windSpeedKmh": 18,
+      "windDirection": "West",
+      "upcomingRainChance": 20,
+      "upcomingRainMm": 0,
+      "condition": "warm_dry",
+      "shortForecast": {
+        "en": "Mostly warm and dry with moderate afternoon winds.",
+        "te": "వాతావరణం ప్రధానంగా పొడిగా, వెచ్చగా ఉండి మధ్యాహ్నం గాలులు వీస్తాయి.",
+        "hi": "मौसम मुख्य रूप से गर्म और शुष्क है, दोपहर में हवा तेज हो सकती है।"
+      }
+    },
+    "nalgonda": {
+      "temperatureC": 30,
+      "humidityPercent": 76,
+      "recentRainfallMm": 12,
+      "windSpeedKmh": 11,
+      "windDirection": "South-West",
+      "upcomingRainChance": 60,
+      "upcomingRainMm": 9,
+      "condition": "humid_clouds",
+      "shortForecast": {
+        "en": "Humid conditions after rain; avoid spraying if clouds thicken.",
+        "te": "వర్షం తర్వాత తేమ ఎక్కువగా ఉంది; మబ్బులు పెరిగితే పిచికారీ వాయిదా వేయండి.",
+        "hi": "बारिश के बाद नमी अधिक है; बादल बढ़ने पर छिड़काव टाल दें।"
+      }
+    }
+  }
+}

@@ -1,0 +1,626 @@
+[
+  {
+    "id": "tomato_yellow_spots",
+    "crop": "tomato",
+    "cropLabels": { "en": "Tomato", "te": "టమాటా", "hi": "टमाटर" },
+    "symptom": "yellow_spots",
+    "symptomLabels": { "en": "Yellow spots on leaves", "te": "ఆకులపై పసుపు మచ్చలు", "hi": "पत्तों पर पीले धब्बे" },
+    "category": "fungal_or_nutrient",
+    "growthStage": "vegetative_to_fruiting",
+    "keywords": [
+      "tomato", "tamatar", "tamata", "టమాటా", "టమోటా", "टमाटर",
+      "yellow", "spots", "spot", "blight", "leaf spot", "yellowing",
+      "పసుపు", "మచ్చలు", "ఆకులు", "పీలా", "पीले", "धब्बे", "पत्ते"
+    ],
+    "possibleCauses": {
+      "en": "This could be early blight after humid weather, or a nutrient stress.",
+      "te": "తేమ వాతావరణం వల్ల ఆకు మచ్చ తెగులు లేదా పోషక లోపం కావచ్చు.",
+      "hi": "नमी के बाद यह अगेती झुलसा रोग या पोषक तत्व की कमी हो सकती है।"
+    },
+    "relevantWeatherConditions": {
+      "prefersHighHumidity": true,
+      "rainSensitive": true,
+      "summary": "Warm temperatures (24-30°C) with high humidity or recent rain favor foliar fungal spots."
+    },
+    "safePreventivePractices": [
+      {
+        "icon": "leaf",
+        "en": "Gently remove badly spotted lower leaves and keep them away from the field.",
+        "te": "బాగా మచ్చలు ఉన్న కింది ఆకులను తొలగించి పొలం బయట వేయండి.",
+        "hi": "नीचे के अधिक धब्बेदार पत्तों को सावधानी से हटाकर खेत से दूर रखें।"
+      },
+      {
+        "icon": "cloud-rain",
+        "en": "Avoid spraying or overhead watering if rain is expected soon.",
+        "te": "వర్షం వచ్చే అవకాశం ఉంటే పిచికారీ మరియు పైనుంచి నీరు పోయడం ఆపండి.",
+        "hi": "यदि जल्द बारिश की संभावना हो तो छिड़काव और ऊपर से सिंचाई न करें।"
+      },
+      {
+        "icon": "phone",
+        "en": "Monitor nearby plants and consult your local KVK before any spray.",
+        "te": "పక్క మొక్కలను గమనించి, పిచికారీ ముందు స్థానిక కేవీకే నిపుణులను సంప్రదించండి.",
+        "hi": "पास के पौधों की निगरानी करें और किसी भी छिड़काव से पहले केवीके से पूछें।"
+      }
+    ],
+    "explanations": {
+      "en": "I cannot be certain from speech alone. Yellow leaf spots on tomato after rain are often early blight or nutrient imbalance.",
+      "te": "మాటల ద్వారా ఖచ్చితంగా చెప్పలేను. వర్షం తర్వాత టమాటాలో పసుపు మచ్చలు ఆకు తెగులు లేదా పోషక లోపం కావచ్చు.",
+      "hi": "केवल बात सुनकर पक्का नहीं कहा जा सकता। बारिश के बाद टमाटर पर पीले धब्बे झुलसा या पोषण कमी से हो सकते हैं।"
+    },
+    "sourceOrganization": "ICAR - Indian Institute of Horticultural Research (IIHR) / KVK Extension Guidelines",
+    "sourceReference": "Seeded prototype knowledge based on ICAR-IIHR tomato crop health practices; to be verified against the cited source.",
+    "isPrototypeSeeded": true
+  },
+  {
+    "id": "tomato_leaf_curl",
+    "crop": "tomato",
+    "cropLabels": { "en": "Tomato", "te": "టమాటా", "hi": "टमाटर" },
+    "symptom": "leaf_curl",
+    "symptomLabels": { "en": "Curling or crinkled leaves", "te": "ఆకులు ముడుచుకుపోవడం", "hi": "पत्तों का मुड़ना" },
+    "category": "viral_vector",
+    "growthStage": "seedling_to_flowering",
+    "keywords": [
+      "tomato", "టమాటా", "टमाटर",
+      "curl", "curling", "curled", "crinkle", "whitefly", "shrinking",
+      "ముడుచుకు", "ముడత", "मुड़", "सिकुड़"
+    ],
+    "possibleCauses": {
+      "en": "This could be leaf curl virus spread by whiteflies, or heat and moisture stress.",
+      "te": "తెల్లదోమ వల్ల వచ్చే ఆకు ముడత లేదా వేడి ఒత్తిడి కావచ్చు.",
+      "hi": "यह सफेद मक्खी से फैलने वाला पर्ण कुंचन रोग या गर्मी का तनाव हो सकता है।"
+    },
+    "relevantWeatherConditions": {
+      "prefersHighHumidity": false,
+      "rainSensitive": true,
+      "summary": "Dry warm spells increase whitefly activity."
+    },
+    "safePreventivePractices": [
+      {
+        "icon": "eye",
+        "en": "Check the underside of leaves for tiny white flies.",
+        "te": "ఆకుల కింది భాగంలో చిన్న తెల్లదోమలు ఉన్నాయో చూడండి.",
+        "hi": "पत्तों के नीचे छोटे सफेद कीटों की जांच करें।"
+      },
+      {
+        "icon": "shield",
+        "en": "Keep field bunds free of weeds that shelter insects.",
+        "te": "పొలం గట్లపై పురుగులకు ఆశ్రయం ఇచ్చే కలుపు మొక్కలను తీసివేయండి.",
+        "hi": "खेत की मेड़ों से खरपतवार हटाएं ताकि कीट न पनपें।"
+      },
+      {
+        "icon": "phone",
+        "en": "Show an affected plant to your local KVK expert before applying treatments.",
+        "te": "మందులు వాడే ముందు స్థానిక కేవీకే నిపుణులకు మొక్కను చూపించండి.",
+        "hi": "कोई भी उपचार करने से पहले स्थानीय केवीके विशेषज्ञ को पौधा दिखाएं।"
+      }
+    ],
+    "explanations": {
+      "en": "I cannot be certain without inspection. Curling tomato leaves often relate to whitefly vectors or moisture stress.",
+      "te": "చూడకుండా ఖచ్చితంగా చెప్పలేను. టమాటా ఆకు ముడత తరచుగా తెల్లదోమ లేదా తేమ ఒత్తిడి వల్ల వస్తుంది.",
+      "hi": "देखे बिना पक्का नहीं कहा जा सकता। टमाटर के पत्ते मुड़ना सफेद मक्खी या नमी के तनाव से हो सकता है।"
+    },
+    "sourceOrganization": "ICAR - Indian Institute of Horticultural Research (IIHR)",
+    "sourceReference": "Seeded prototype knowledge based on ICAR-IIHR integrated pest management notes; to be verified against the cited source.",
+    "isPrototypeSeeded": true
+  },
+  {
+    "id": "tomato_wilting",
+    "crop": "tomato",
+    "cropLabels": { "en": "Tomato", "te": "టమాటా", "hi": "टमाटर" },
+    "symptom": "wilting",
+    "symptomLabels": { "en": "Plant wilting or drooping", "te": "మొక్కలు వాడిపోవడం", "hi": "पौधे का मुरझाना" },
+    "category": "water_or_root",
+    "growthStage": "all_stages",
+    "keywords": [
+      "tomato", "టమాటా", "टमाटर",
+      "wilt", "wilting", "drooping", "drying", "water", "root",
+      "వాడి", "ఎండి", "मुरझा", "सूख"
+    ],
+    "possibleCauses": {
+      "en": "This could be excess water around roots, dry soil stress, or root wilt.",
+      "te": "వేర్ల వద్ద నీరు నిలవడం, నీటి కొరత లేదా వేరు కుళ్ళు కావచ్చు.",
+      "hi": "यह जड़ों में जलभराव, पानी की कमी या उकठा रोग के कारण हो सकता है।"
+    },
+    "relevantWeatherConditions": {
+      "prefersHighHumidity": true,
+      "rainSensitive": true,
+      "summary": "Standing water after rain or sudden afternoon heat accelerates wilting."
+    },
+    "safePreventivePractices": [
+      {
+        "icon": "droplets",
+        "en": "Check soil moisture near the root before watering again.",
+        "te": "మళ్ళీ నీరు పెట్టే ముందు వేర్ల దగ్గర మట్టి తేమను పరీక్షించండి.",
+        "hi": "दोबारा सिंचाई करने से पहले जड़ के पास मिट्टी की नमी जांचें।"
+      },
+      {
+        "icon": "waves",
+        "en": "Drain standing rainwater from the plant rows promptly.",
+        "te": "పొలంలో నిలిచిన వర్షపు నీటిని వెంటనే బయటకు పంపండి.",
+        "hi": "पौधों की कतारों से जमा बारिश का पानी तुरंत बाहर निकालें।"
+      },
+      {
+        "icon": "phone",
+        "en": "Contact your local KVK if plants stay wilted in cool morning hours.",
+        "te": "ఉదయం చల్లగా ఉన్నప్పుడు కూడా మొక్కలు వాడి ఉంటే కేవీకేను సంప్రదించండి.",
+        "hi": "सुबह ठंड में भी पौधे मुरझाए रहें तो केवीके से संपर्क करें।"
+      }
+    ],
+    "explanations": {
+      "en": "I cannot confirm the exact cause from speech. Tomato wilting can come from root waterlogging, drought, or wilt disease.",
+      "te": "మాటల వల్ల ఖచ్చితమైన కారణం చెప్పలేను. టమాటా వాడిపోవడం నీరు నిలవడం లేదా వేరు వ్యాధి వల్ల కావచ్చు.",
+      "hi": "बोलने मात्र से कारण पक्का नहीं हो सकता। टमाटर का मुरझाना जलभराव, सूखा या जड़ रोग से हो सकता है।"
+    },
+    "sourceOrganization": "State Agricultural Universities (PJTSAU / ANGRAU)",
+    "sourceReference": "Seeded prototype knowledge based on SAU vegetable drainage guidelines; to be verified against the cited source.",
+    "isPrototypeSeeded": true
+  },
+  {
+    "id": "rice_leaf_blast",
+    "crop": "rice",
+    "cropLabels": { "en": "Rice (Paddy)", "te": "వరి", "hi": "धान" },
+    "symptom": "brown_spots",
+    "symptomLabels": { "en": "Brown or spindle spots on leaves", "te": "ఆకులపై గోధుమ మచ్చలు", "hi": "पत्तों पर भूरे धब्बे" },
+    "category": "fungal",
+    "growthStage": "tillering_to_panicle",
+    "keywords": [
+      "rice", "paddy", "dhan", "vari", "వరి", "धान", "चावल",
+      "blast", "brown", "spots", "fungal", "lesion", "sheath",
+      "మచ్చలు", "గోధుమ", "అగ్గితెగులు", "भूरे", "धब्बे", "झोंका"
+    ],
+    "possibleCauses": {
+      "en": "This could be a fungal leaf spot such as blast, especially in humid weather.",
+      "te": "తేమ ఎక్కువగా ఉన్నప్పుడు వచ్చే అగ్గితెగులు వంటి శిలీంధ్ర వ్యాధి కావచ్చు.",
+      "hi": "अधिक नमी में यह धान का झोंका रोग या फफूंद धब्बा हो सकता है।"
+    },
+    "relevantWeatherConditions": {
+      "prefersHighHumidity": true,
+      "rainSensitive": true,
+      "summary": "Cloudy skies, dew, and high humidity encourage fungal leaf spots."
+    },
+    "safePreventivePractices": [
+      {
+        "icon": "eye",
+        "en": "Inspect the field closely for spreading spots on young leaves.",
+        "te": "లేత ఆకులపై మచ్చలు పెరుగుతున్నాయో లేదో రోజూ గమనించండి.",
+        "hi": "नई पत्तियों पर धब्बे बढ़ रहे हैं या नहीं, इसकी जांच करें।"
+      },
+      {
+        "icon": "sprout",
+        "en": "Avoid applying extra nitrogen or urea while spots are spreading.",
+        "te": "మచ్చలు వ్యాపిస్తున్నప్పుడు అదనపు యూరియా వేయడం ఆపండి.",
+        "hi": "धब्बे फैलते समय अतिरिक्त यूरिया या नाइट्रोजन न डालें।"
+      },
+      {
+        "icon": "phone",
+        "en": "Consult your local KVK before spraying any crop protection product.",
+        "te": "ఏదైనా పిచికారీ చేసే ముందు స్థానిక కేవీకే నిపుణులను అడగండి.",
+        "hi": "किसी भी छिड़काव से पहले अपने स्थानीय केवीके से सलाह लें।"
+      }
+    ],
+    "explanations": {
+      "en": "I cannot be certain without seeing the leaves. Brown spindle spots in paddy may be fungal blast or sheath spot.",
+      "te": "ఆకులు చూడకుండా ఖచ్చితంగా చెప్పలేను. వరిలో గోధుమ మచ్చలు అగ్గితెగులు వంటి ఫంగల్ సమస్య కావచ్చు.",
+      "hi": "पत्ते देखे बिना पक्का नहीं कहा जा सकता। धान में भूरे धब्बे फफूंद रोग या झोंका हो सकते हैं।"
+    },
+    "sourceOrganization": "ICAR - Indian Institute of Rice Research (IIRR)",
+    "sourceReference": "Seeded prototype knowledge based on ICAR-IIRR rice blast advisory; to be verified against the cited source.",
+    "isPrototypeSeeded": true
+  },
+  {
+    "id": "rice_nutrient_yellowing",
+    "crop": "rice",
+    "cropLabels": { "en": "Rice (Paddy)", "te": "వరి", "hi": "धान" },
+    "symptom": "yellowing_leaves",
+    "symptomLabels": { "en": "Leaves turning pale yellow", "te": "ఆకులు పసుపు రంగులోకి మారడం", "hi": "पत्तों का पीला पड़ना" },
+    "category": "nutrient",
+    "growthStage": "active_tillering",
+    "keywords": [
+      "rice", "paddy", "వరి", "धान",
+      "yellow", "yellowing", "pale", "nutrient", "nitrogen", "zinc", "urea", "fertilizer",
+      "పసుపు", "పోషక", "యూరియా", "पीला", "पीले", "यूरिया", "खाद"
+    ],
+    "possibleCauses": {
+      "en": "This could be nitrogen or zinc nutrient deficiency, or poor root aeration.",
+      "te": "నత్రజని లేదా జింక్ పోషక లోపం, లేదా వేర్లకు గాలి ఆడకపోవడం కావచ్చు.",
+      "hi": "यह नाइट्रोजन या जिंक की कमी, या जड़ों में हवा की कमी से हो सकता है।"
+    },
+    "relevantWeatherConditions": {
+      "prefersHighHumidity": false,
+      "rainSensitive": true,
+      "summary": "Heavy rain can leach nutrients or keep fields overly flooded."
+    },
+    "safePreventivePractices": [
+      {
+        "icon": "layers",
+        "en": "Observe whether older lower leaves or new leaves are yellowing first.",
+        "te": "ముందుగా కింది పాత ఆకులు పసుపు అవుతున్నాయో, కొత్త ఆకులో చూడండి.",
+        "hi": "देखें कि पहले नीचे के पुराने पत्ते पीले हो रहे हैं या नए पत्ते।"
+      },
+      {
+        "icon": "waves",
+        "en": "Drain excess deep water briefly to help roots breathe better.",
+        "te": "వేర్లకు గాలి ఆడటానికి ఎక్కువ నీటిని కొద్దిగా బయటకు పంపండి.",
+        "hi": "जड़ों को हवा मिलने के लिए अधिक गहरा पानी थोड़ा निकालें।"
+      },
+      {
+        "icon": "phone",
+        "en": "Ask your local KVK about soil or zinc testing before adding fertilizer.",
+        "te": "ఎరువు వేసే ముందు మట్టి పరీక్ష కోసం స్థానిక కేవీకేను సంప్రదించండి.",
+        "hi": "खाद डालने से पहले मिट्टी जांच के लिए स्थानीय केवीके से पूछें।"
+      }
+    ],
+    "explanations": {
+      "en": "I cannot confirm without a field check. Pale yellowing in paddy often points to nutrient deficiency or root stress.",
+      "te": "పొలం చూడకుండా ఖచ్చితంగా చెప్పలేను. వరి ఆకులు పాలిపోవడం పోషక లోపం వల్ల కావచ్చు.",
+      "hi": "खेत देखे बिना पक्का नहीं कहा जा सकता। धान का पीला पड़ना अक्सर पोषक तत्व की कमी से होता है।"
+    },
+    "sourceOrganization": "ICAR - Indian Institute of Rice Research (IIRR) / PJTSAU",
+    "sourceReference": "Seeded prototype knowledge based on ICAR-IIRR nutrient management notes; to be verified against the cited source.",
+    "isPrototypeSeeded": true
+  },
+  {
+    "id": "rice_waterlogging",
+    "crop": "rice",
+    "cropLabels": { "en": "Rice (Paddy)", "te": "వరి", "hi": "धान" },
+    "symptom": "waterlogging",
+    "symptomLabels": { "en": "Flooded crop or rotting base", "te": "నీరు నిలిచి మొక్క కుళ్ళడం", "hi": "जलभराव से पौधा गलना" },
+    "category": "water",
+    "growthStage": "seedling_to_tillering",
+    "keywords": [
+      "rice", "paddy", "వరి", "धान",
+      "water", "flood", "flooded", "waterlogging", "submerged", "drainage", "rot", "irrigation",
+      "నీరు", "వరద", "ముంపు", "కుళ్ళు", "पानी", "जलभराव", "बाढ़", "गल"
+    ],
+    "possibleCauses": {
+      "en": "Excess standing water can reduce root oxygen and weaken young paddy stems.",
+      "te": "ఎక్కువ రోజులు నీరు నిలిస్తే వేర్లకు ఆక్సిజన్ తగ్గి మొక్కలు బలహీనపడతాయి.",
+      "hi": "अधिक समय तक पानी भरे रहने से जड़ों को हवा नहीं मिलती और पौधे कमजोर होते हैं।"
+    },
+    "relevantWeatherConditions": {
+      "prefersHighHumidity": true,
+      "rainSensitive": true,
+      "summary": "Continuous heavy rain increases submergence risk."
+    },
+    "safePreventivePractices": [
+      {
+        "icon": "waves",
+        "en": "Open field outlets slowly to drain water down to a shallow level.",
+        "te": "పొలం గట్ల ద్వారాలను తెరిచి అదనపు నీటిని నెమ్మదిగా బయటకు పంపండి.",
+        "hi": "खेत के निकास खोलकर अतिरिक्त पानी को धीरे-धीरे बाहर निकालें।"
+      },
+      {
+        "icon": "droplets",
+        "en": "Pause irrigation until water levels return to normal.",
+        "te": "నీటి మట్టం సాధారణ స్థితికి వచ్చే వరకు నీరు పెట్టడం ఆపండి.",
+        "hi": "पानी का स्तर सामान्य होने तक अगली सिंचाई रोक दें।"
+      },
+      {
+        "icon": "phone",
+        "en": "Seek advice from your agricultural officer if submergence lasts over two days.",
+        "te": "రెండు రోజులకు పైగా ముంపు ఉంటే వ్యవసాయ అధికారిని సంప్రదించండి.",
+        "hi": "दो दिन से अधिक जलभराव रहे तो कृषि अधिकारी से सलाह लें।"
+      }
+    ],
+    "explanations": {
+      "en": "I cannot inspect the field directly. Prolonged deep standing water stresses rice roots and slows tillering.",
+      "te": "నేరుగా పొలం చూడలేను. ఎక్కువ లోతులో నీరు నిలిస్తే వరి వేర్లకు ఒత్తిడి కలుగుతుంది.",
+      "hi": "खेत को सीधे देखे बिना पक्का नहीं कह सकते। गहरा पानी भरे रहने से धान की जड़ें कमजोर पड़ती हैं।"
+    },
+    "sourceOrganization": "ICAR - National Rice Research Institute (NRRI)",
+    "sourceReference": "Seeded prototype knowledge based on ICAR-NRRI excess water management guidelines; to be verified against the cited source.",
+    "isPrototypeSeeded": true
+  },
+  {
+    "id": "cotton_leaf_reddening",
+    "crop": "cotton",
+    "cropLabels": { "en": "Cotton", "te": "పత్తి", "hi": "कपास" },
+    "symptom": "reddening_curling",
+    "symptomLabels": { "en": "Reddening or curling leaves", "te": "ఆకులు ఎర్రబడటం లేదా ముడుచుకోవడం", "hi": "पत्तों का लाल होना या मुड़ना" },
+    "category": "nutrient_or_pest",
+    "growthStage": "flowering_to_boll",
+    "keywords": [
+      "cotton", "kapas", "patti", "పత్తి", "कपास",
+      "red", "reddening", "curl", "sucking", "jassids", "thrips",
+      "ఎర్ర", "ముడుచు", "लाल", "मुड़"
+    ],
+    "possibleCauses": {
+      "en": "This could be nutrient stress after cool nights or sucking pest feeding.",
+      "te": "చల్లని రాత్రుల వల్ల పోషక ఒత్తిడి లేదా రసం పీల్చే పురుగుల వల్ల కావచ్చు.",
+      "hi": "यह ठंडी रातों से पोषण तनाव या रस चूसने वाले कीटों के कारण हो सकता है।"
+    },
+    "relevantWeatherConditions": {
+      "prefersHighHumidity": false,
+      "rainSensitive": true,
+      "summary": "Cool nights after rain or dry spells can trigger leaf reddening."
+    },
+    "safePreventivePractices": [
+      {
+        "icon": "eye",
+        "en": "Check the underside of leaves for small green hoppers or insects.",
+        "te": "ఆకుల కింది భాగంలో చిన్న పురుగులు ఉన్నాయో లేదో పరిశీలించండి.",
+        "hi": "पत्तों के नीचे छोटे हरे कीटों की जांच करें।"
+      },
+      {
+        "icon": "waves",
+        "en": "Ensure water does not stagnate around cotton roots after rain.",
+        "te": "వర్షం తర్వాత పత్తి వేర్ల వద్ద నీరు నిలవకుండా చూడండి.",
+        "hi": "बारिश के बाद कपास की जड़ों के पास पानी जमा न होने दें।"
+      },
+      {
+        "icon": "phone",
+        "en": "Consult your local KVK before spraying any pesticide.",
+        "te": "ఏదైనా మందు పిచికారీ చేసే ముందు కేవీకే నిపుణులను సంప్రదించండి.",
+        "hi": "किसी भी कीटनाशक के छिड़काव से पहले स्थानीय केवीके से पूछें।"
+      }
+    ],
+    "explanations": {
+      "en": "I cannot be certain from speech alone. Cotton leaf reddening may come from nutrient imbalance or sucking insects.",
+      "te": "మాటల ద్వారా ఖచ్చితంగా చెప్పలేను. పత్తిలో ఆకులు ఎర్రబడటం పోషక లోపం లేదా పురుగుల వల్ల కావచ్చు.",
+      "hi": "केवल बात से पक्का नहीं हो सकता। कपास के पत्ते लाल होना पोषण की कमी या कीट से हो सकता है।"
+    },
+    "sourceOrganization": "ICAR - Central Institute for Cotton Research (CICR)",
+    "sourceReference": "Seeded prototype knowledge based on ICAR-CICR cotton health advisories; to be verified against the cited source.",
+    "isPrototypeSeeded": true
+  },
+  {
+    "id": "cotton_bollworm",
+    "crop": "cotton",
+    "cropLabels": { "en": "Cotton", "te": "పత్తి", "hi": "कपास" },
+    "symptom": "boll_damage",
+    "symptomLabels": { "en": "Holes in bolls or flower drop", "te": "కాయలకు రంధ్రాలు లేదా పూత రాలడం", "hi": "टिंडों में छेद या फूल झड़ना" },
+    "category": "pest",
+    "growthStage": "flowering_to_boll",
+    "keywords": [
+      "cotton", "పత్తి", "कपास",
+      "boll", "bollworm", "worm", "hole", "holes", "flower drop", "pest",
+      "కాయ", "రంధ్ర", "పురుగు", "పూత", "टिंडे", "छेद", "सुंडी", "कीड़ा"
+    ],
+    "possibleCauses": {
+      "en": "This could be bollworm feeding inside squares or young bolls.",
+      "te": "కాయలు మరియు మొగ్గలలో కాయతొలుచు పురుగు ఆశించి ఉండవచ్చు.",
+      "hi": "यह कपास की सुंडी या बॉलवर्म के प्रकोप के कारण हो सकता है।"
+    },
+    "relevantWeatherConditions": {
+      "prefersHighHumidity": true,
+      "rainSensitive": true,
+      "summary": "Warm humid evenings favor moth egg-laying."
+    },
+    "safePreventivePractices": [
+      {
+        "icon": "eye",
+        "en": "Inspect fallen squares and flared bracts across the field.",
+        "te": "రాలిన మొగ్గలు మరియు కాయలను పొలం అంతటా పరిశీలించండి.",
+        "hi": "गिरे हुए फूलों और टिंडों की खेत में नियमित जांच करें।"
+      },
+      {
+        "icon": "shield",
+        "en": "Collect and destroy fallen infested bolls safely away from crop rows.",
+        "te": "రాలిన పురుగు పట్టిన కాయలను ఏరి పొలం బయట నాశనం చేయండి.",
+        "hi": "कीट लगे गिरे टिंडों को इकट्ठा करके खेत से दूर नष्ट करें।"
+      },
+      {
+        "icon": "phone",
+        "en": "Contact KVK immediately for safe monitoring traps and approved guidance.",
+        "te": "సురక్షిత నివారణ మరియు ట్రాప్‌ల కోసం వెంటనే కేవీకేను సంప్రదించండి.",
+        "hi": "सुरक्षित नियंत्रण और ट्रैप की जानकारी के लिए तुरंत केवीके से संपर्क करें।"
+      }
+    ],
+    "explanations": {
+      "en": "I cannot confirm without inspecting a boll. Holes in cotton squares or bolls often indicate bollworm damage.",
+      "te": "కాయను చూడకుండా ఖచ్చితంగా చెప్పలేను. పత్తి కాయలపై రంధ్రాలు కాయతొలుచు పురుగు కావచ్చు.",
+      "hi": "टिंडे को देखे बिना पक्का नहीं कहा जा सकता। छेद होना अक्सर सुंडी के प्रकोप का संकेत है।"
+    },
+    "sourceOrganization": "ICAR - Central Institute for Cotton Research (CICR)",
+    "sourceReference": "Seeded prototype knowledge based on ICAR-CICR pink bollworm awareness notes; to be verified against the cited source.",
+    "isPrototypeSeeded": true
+  },
+  {
+    "id": "cotton_wilt",
+    "crop": "cotton",
+    "cropLabels": { "en": "Cotton", "te": "పత్తి", "hi": "कपास" },
+    "symptom": "wilting",
+    "symptomLabels": { "en": "Sudden wilting or root rot", "te": "మొక్క అకస్మాత్తుగా వాడిపోవడం", "hi": "पौधे का अचानक मुरझाना" },
+    "category": "water_or_root",
+    "growthStage": "all_stages",
+    "keywords": [
+      "cotton", "పత్తి", "कपास",
+      "wilt", "wilting", "drooping", "root rot", "drying",
+      "వాడి", "ఎండి", "వేరు", "मुरझा", "सूख"
+    ],
+    "possibleCauses": {
+      "en": "This could be parawilt after rain followed by sun, or root wilt.",
+      "te": "వర్షం తర్వాత ఎండ రావడం వల్ల ఆకస్మిక వాడు లేదా వేరు కుళ్ళు కావచ్చు.",
+      "hi": "बारिश के बाद तेज धूप से पैराविल्ट या जड़ गलन रोग हो सकता है।"
+    },
+    "relevantWeatherConditions": {
+      "prefersHighHumidity": true,
+      "rainSensitive": true,
+      "summary": "Heavy rain followed by bright sun can cause sudden cotton wilting."
+    },
+    "safePreventivePractices": [
+      {
+        "icon": "waves",
+        "en": "Drain excess rainwater from cotton furrows as soon as possible.",
+        "te": "పత్తి సాళ్లలో నిలిచిన వర్షపు నీటిని త్వరగా బయటకు పంపండి.",
+        "hi": "कपास की कतारों से अतिरिक्त बारिश का पानी जल्दी निकालें।"
+      },
+      {
+        "icon": "droplets",
+        "en": "Avoid heavy irrigation until soil drains and plants stabilize.",
+        "te": "నేల ఆరి మొక్కలు కుదురుకునే వరకు ఎక్కువ నీరు పెట్టకండి.",
+        "hi": "मिट्टी सूखने और पौधे संभलने तक अधिक सिंचाई न करें।"
+      },
+      {
+        "icon": "phone",
+        "en": "Consult your local KVK if wilting continues across patches.",
+        "te": "పొలంలో గుంపులుగా మొక్కలు వాడిపోతుంటే కేవీకే నిపుణులను కలవండి.",
+        "hi": "यदि खेत में कई जगह पौधे मुरझा रहे हैं तो केवीके से सलाह लें।"
+      }
+    ],
+    "explanations": {
+      "en": "I cannot confirm from speech alone. Sudden cotton drooping after rain is often parawilt or root stress.",
+      "te": "మాటల ద్వారా ఖచ్చితంగా చెప్పలేను. వర్షం తర్వాత పత్తి వాడిపోవడం వేరు ఒత్తిడి వల్ల కావచ్చు.",
+      "hi": "केवल बात से पक्का नहीं हो सकता। बारिश के बाद कपास मुरझाना जड़ के तनाव से हो सकता है।"
+    },
+    "sourceOrganization": "ICAR - Central Institute for Cotton Research (CICR) / PJTSAU",
+    "sourceReference": "Seeded prototype knowledge based on CICR parawilt management notes; to be verified against the cited source.",
+    "isPrototypeSeeded": true
+  },
+  {
+    "id": "pulses_pod_borer",
+    "crop": "pulses",
+    "cropLabels": { "en": "Pulses (Red/Green Gram)", "te": "పప్పుధాన్యాలు (కంది/పెసర)", "hi": "दलहन (अरहर/मूंग)" },
+    "symptom": "pod_borer",
+    "symptomLabels": { "en": "Holes in pods or flowers", "te": "కాయలు లేదా పూలపై రంధ్రాలు", "hi": "फलियों या फूलों में छेद" },
+    "category": "pest",
+    "growthStage": "flowering_to_podding",
+    "keywords": [
+      "pulses", "pulse", "red gram", "tur", "arhar", "green gram", "moong", "chana", "chickpea", "kandi", "pesara", "minumu",
+      "పప్పు", "కంది", "పెసర", "మినుము", "శనగ", "दलहन", "अरहर", "तूर", "मूंग", "चना",
+      "pod", "borer", "hole", "worm", "flower", "కాయ", "రంధ్రం", "పురుగు", "फली", "छेद", "इल्ली"
+    ],
+    "possibleCauses": {
+      "en": "This could be pod borer caterpillars feeding on buds and young pods.",
+      "te": "మొగ్గలు మరియు లేత కాయలను తినే కాయతొలుచు పురుగు కావచ్చు.",
+      "hi": "यह कलियों और नई फलियों को खाने वाली फली छेदक इल्ली हो सकती है।"
+    },
+    "relevantWeatherConditions": {
+      "prefersHighHumidity": false,
+      "rainSensitive": true,
+      "summary": "Cloudy mild weather during pod formation favors borer incidence."
+    },
+    "safePreventivePractices": [
+      {
+        "icon": "eye",
+        "en": "Check ten plants across your field for caterpillars on buds.",
+        "te": "పొలంలో పది మొక్కల మొగ్గలపై పురుగులు ఉన్నాయో చూడండి.",
+        "hi": "खेत में दस पौधों की कलियों पर इल्ली की जांच करें।"
+      },
+      {
+        "icon": "cloud-rain",
+        "en": "Do not spray anything just before expected rain or strong wind.",
+        "te": "వర్షం లేదా బలమైన గాలి వచ్చే ముందు ఏమీ పిచికారీ చేయకండి.",
+        "hi": "बारिश या तेज हवा से ठीक पहले कोई छिड़काव न करें।"
+      },
+      {
+        "icon": "phone",
+        "en": "Ask your local KVK for safe pest threshold advice.",
+        "te": "సురక్షిత నివారణ సూచనల కోసం స్థానిక కేవీకేను అడగండి.",
+        "hi": "सुरक्षित नियंत्रण की सलाह के लिए स्थानीय केवीके से पूछें।"
+      }
+    ],
+    "explanations": {
+      "en": "I cannot confirm without inspection. Holes in pulse pods commonly point to pod borer activity.",
+      "te": "చూడకుండా ఖచ్చితంగా చెప్పలేను. కంది లేదా పెసర కాయలపై రంధ్రాలు కాయతొలుచు పురుగు వల్ల కావచ్చు.",
+      "hi": "देखे बिना पक्का नहीं हो सकता। दलहन की फलियों में छेद अक्सर फली छेदक से होते हैं।"
+    },
+    "sourceOrganization": "ICAR - Indian Institute of Pulses Research (IIPR)",
+    "sourceReference": "Seeded prototype knowledge based on ICAR-IIPR pulses pest surveillance notes; to be verified against the cited source.",
+    "isPrototypeSeeded": true
+  },
+  {
+    "id": "pulses_yellow_mosaic",
+    "crop": "pulses",
+    "cropLabels": { "en": "Pulses (Red/Green Gram)", "te": "పప్పుధాన్యాలు (కంది/పెసర)", "hi": "दलहन (अरहर/मूंग)" },
+    "symptom": "yellow_mosaic",
+    "symptomLabels": { "en": "Yellow patches on leaves", "te": "ఆకులపై పసుపు మచ్చల వల", "hi": "पत्तों पर पीले चकत्ते" },
+    "category": "viral_vector",
+    "growthStage": "vegetative_to_flowering",
+    "keywords": [
+      "pulses", "moong", "green gram", "black gram", "urad", "kandi", "pesara", "కంది", "పెసర", "दलहन", "मूंग", "अरहर",
+      "yellow", "mosaic", "spots", "patches", "whitefly",
+      "పసుపు", "మచ్చలు", "పీలా", "पीले", "चकत्ते"
+    ],
+    "possibleCauses": {
+      "en": "This could be yellow mosaic spread by whiteflies, or early nutrient stress.",
+      "te": "తెల్లదోమ వల్ల వచ్చే పసుపు మొజాయిక్ లేదా పోషక లోపం కావచ్చు.",
+      "hi": "यह सफेद मक्खी से फैलने वाला पीला मोजेक या पोषण की कमी हो सकती है।"
+    },
+    "relevantWeatherConditions": {
+      "prefersHighHumidity": false,
+      "rainSensitive": true,
+      "summary": "Warm dry weather increases whitefly spread."
+    },
+    "safePreventivePractices": [
+      {
+        "icon": "leaf",
+        "en": "Remove early severely yellowed plants carefully to slow spread.",
+        "te": "బాగా పసుపు రంగులోకి మారిన మొదటి మొక్కలను జాగ్రత్తగా తీసివేయండి.",
+        "hi": "शुरू में पूरी तरह पीले पड़े पौधों को सावधानी से हटा दें।"
+      },
+      {
+        "icon": "shield",
+        "en": "Keep field borders clean of weeds where insects hide.",
+        "te": "పురుగులు దాగే కలుపు మొక్కలను పొలం అంచుల నుండి తీసివేయండి.",
+        "hi": "खेत के किनारों से कीटों को आश्रय देने वाले खरपतवार हटाएं।"
+      },
+      {
+        "icon": "phone",
+        "en": "Consult your local KVK before taking chemical control steps.",
+        "te": "మందులు వాడే ముందు స్థానిక కేవీకే నిపుణులను సంప్రదించండి.",
+        "hi": "दवा के उपयोग से पहले अपने स्थानीय केवीके से सलाह लें।"
+      }
+    ],
+    "explanations": {
+      "en": "I cannot be certain from speech alone. Patchy yellow patterns on pulse leaves may be mosaic or nutrient stress.",
+      "te": "మాటల వల్ల ఖచ్చితంగా చెప్పలేను. పెసర లేదా కంది ఆకులపై పసుపు మచ్చలు మొజాయిక్ కావచ్చు.",
+      "hi": "केवल बात से पक्का नहीं हो सकता। दलहन के पत्तों पर पीले चकत्ते मोजेक या पोषण कमी से हो सकते हैं।"
+    },
+    "sourceOrganization": "ICAR - Indian Institute of Pulses Research (IIPR)",
+    "sourceReference": "Seeded prototype knowledge based on ICAR-IIPR yellow mosaic advisory; to be verified against the cited source.",
+    "isPrototypeSeeded": true
+  },
+  {
+    "id": "pulses_wilt",
+    "crop": "pulses",
+    "cropLabels": { "en": "Pulses (Red/Green Gram)", "te": "పప్పుధాన్యాలు (కంది/పెసర)", "hi": "दलहन (अरहर/मूंग)" },
+    "symptom": "wilting",
+    "symptomLabels": { "en": "Plants drying in patches", "te": "మొక్కలు ఎండిపోవడం", "hi": "पौधों का सूखना" },
+    "category": "water_or_root",
+    "growthStage": "flowering_to_podding",
+    "keywords": [
+      "pulses", "red gram", "arhar", "chana", "kandi", "కంది", "శనగ", "दलहन", "अरहर", "चना",
+      "wilt", "wilting", "drying", "dry", "root",
+      "వాడి", "ఎండి", "मुरझा", "सूख"
+    ],
+    "possibleCauses": {
+      "en": "This could be root wilt fungus or moisture stress around roots.",
+      "te": "వేరు ఎండు తెగులు లేదా వేర్ల వద్ద తేమ సమస్య కావచ్చు.",
+      "hi": "यह जड़ का उकठा रोग या जड़ों में नमी के असंतुलन से हो सकता है।"
+    },
+    "relevantWeatherConditions": {
+      "prefersHighHumidity": false,
+      "rainSensitive": true,
+      "summary": "Waterlogging followed by dry heat worsens wilt in pulses."
+    },
+    "safePreventivePractices": [
+      {
+        "icon": "waves",
+        "en": "Ensure rainwater drains cleanly and does not pool near stems.",
+        "te": "మొక్కల కాండం వద్ద వర్షపు నీరు నిలవకుండా కాలువలు తీయండి.",
+        "hi": "पौधों के तने के पास बारिश का पानी जमा न होने दें।"
+      },
+      {
+        "icon": "sprout",
+        "en": "Avoid pulling and dragging wilted plants across healthy rows.",
+        "te": "వాడిన మొక్కలను ఆరోగ్యమైన సాళ్ల మీదుగా లాగకండి.",
+        "hi": "मुरझाए पौधों को स्वस्थ कतारों के बीच से न ले जाएं।"
+      },
+      {
+        "icon": "phone",
+        "en": "Show a wilted root sample to your local KVK expert.",
+        "te": "వాడిన మొక్క వేరును స్థానిక కేవీకే నిపుణులకు చూపించండి.",
+        "hi": "मुरझाए पौधे की जड़ का नमूना स्थानीय केवीके विशेषज्ञ को दिखाएं।"
+      }
+    ],
+    "explanations": {
+      "en": "I cannot confirm without examining the stem and roots. Patchy drying in pulses can be wilt or waterlogging stress.",
+      "te": "వేర్లు చూడకుండా ఖచ్చితంగా చెప్పలేను. కంది మొక్కలు ఎండిపోవడం ఎండు తెగులు కావచ్చు.",
+      "hi": "जड़ देखे बिना पक्का नहीं कहा जा सकता। दलहन में पौधों का सूखना उकठा रोग या जलभराव से हो सकता है।"
+    },
+    "sourceOrganization": "ICAR - Indian Institute of Pulses Research (IIPR) / ANGRAU",
+    "sourceReference": "Seeded prototype knowledge based on ICAR-IIPR wilt management guidelines; to be verified against the cited source.",
+    "isPrototypeSeeded": true
+  }
+]

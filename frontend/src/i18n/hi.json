@@ -1,0 +1,134 @@
+{
+  "app": {
+    "title": "किसान सलाहकार (Farmer Advisor)",
+    "subtitle": "किसानों के लिए सम्मानजनक वॉयस कृषि सहायक",
+    "welcome": "नमस्ते। किसान सलाहकार में आपका स्वागत है। कृपया अपनी भाषा चुनें।",
+    "startAudioButton": "वॉयस सहायक शुरू करें",
+    "footerNote": "यह एक प्रोटोटाइप कृषि सहायक है। खेत से जुड़े जरूरी निर्णय अपने स्थानीय कृषि विज्ञान केंद्र (KVK) से जांच लें।"
+  },
+  "badges": {
+    "demoMode": "डेमो मोड (DEMO)",
+    "live": "लाइव (LIVE)",
+    "simulated": "नकली डेमो डेटा",
+    "offlineKnowledge": "ऑफलाइन जानकारी",
+    "seededKnowledge": "प्रोटोटाइप जानकारी"
+  },
+  "connection": {
+    "connected": "जुड़ा हुआ",
+    "poor": "धीमा नेटवर्क",
+    "offline": "ऑफलाइन",
+    "offlineBanner": "आप ऑफलाइन हैं। बुनियादी फसल सलाह उपलब्ध है, लेकिन मौसम और मंडी भाव के लिए इंटरनेट जरूरी है।"
+  },
+  "language": {
+    "heading": "अपनी भाषा चुनें",
+    "prompt": "तेलुगु, हिंदी या अंग्रेजी बोलें।"
+  },
+  "voice": {
+    "micIdle": "बोलने के लिए दबाएं",
+    "micListening": "सुन रहा हूँ...",
+    "micProcessing": "सोच रहा हूँ...",
+    "micSpeaking": "बोल रहा हूँ...",
+    "micUnsupported": "इस ब्राउज़र में वॉयस इनपुट उपलब्ध नहीं है। कृपया नीचे दिए गए बड़े चित्र बटन चुनें।",
+    "ttsMissingVoice": "इस डिवाइस पर इस भाषा की आवाज उपलब्ध नहीं है। कृपया नीचे लिखा साफ संदेश पढ़ें।",
+    "transcriptLabel": "आपने जो कहा",
+    "noTranscriptYet": "बड़ा माइक्रोफोन बटन दबाकर सहज रूप से बोलें।",
+    "repeatButton": "दोबारा सुनें",
+    "stopSpeakingButton": "बोलना रोकें",
+    "noiseRetry": "आपकी आवाज साफ नहीं आई। कृपया पास आकर बोलें।",
+    "noiseFallbackIntro": "आइए चित्र बटन से चुनें। कृपया अपनी फसल और समस्या दबाएं।"
+  },
+  "prompts": {
+    "askProblem": "अपनी समस्या बताएं।",
+    "askDistrict": "आप किस जिले में हैं?",
+    "askPermission": "क्या मैं कुछ सुरक्षित कदम बताऊं?",
+    "permissionDeclined": "जी ठीक है। क्या मैं जानकारी दोहराऊं या आपको विशेषज्ञ से जोड़ूं?",
+    "confirmSuffix": "क्या यह सही है?",
+    "confirmAskAgain": "कृपया अपनी फसल और समस्या दोबारा बताएं।",
+    "lowConfidence": "मैं निश्चित नहीं हूं। क्या आप फोटो भेज सकते हैं, या मैं आपको कृषि विशेषज्ञ से जोड़ूं?",
+    "adviceIntro": "ये सुरक्षित शुरुआती कदम हैं। खेत देखे बिना पक्का नहीं कहा जा सकता।",
+    "followUpReady": "आप सिंचाई, बारिश या मंडी भाव के बारे में और सवाल पूछ सकते हैं।",
+    "askCropForMandi": "आप किस फसल का भाव जानना चाहते हैं?",
+    "offlineWeatherUnavailable": "ऑफलाइन में मौसम की जानकारी उपलब्ध नहीं है। इंटरनेट आने पर देखें।",
+    "offlineMandiUnavailable": "मंडी भाव के लिए इंटरनेट जरूरी है। ऑनलाइन होने पर दोबारा पूछें।"
+  },
+  "buttons": {
+    "yes": "हाँ",
+    "no": "नहीं",
+    "newConversation": "नई बातचीत",
+    "resetSession": "रीसेट",
+    "clearHistory": "सत्र साफ करें",
+    "takePhoto": "फोटो लें (वैकल्पिक)",
+    "retakePhoto": "दोबारा फोटो लें",
+    "analyzePhotoDemo": "फोटो जांचें (डेमो)",
+    "callExpert": "किसान कॉल सेंटर पर कॉल करें",
+    "runDemoScenario": "डेमो चलाएं",
+    "skipPhoto": "बिना फोटो आगे बढ़ें"
+  },
+  "sections": {
+    "detectedHeading": "समझी गई जानकारी",
+    "cropLabel": "फसल",
+    "symptomLabel": "लक्षण",
+    "districtLabel": "जिला",
+    "adviceHeading": "सुझाए गए सुरक्षित कदम",
+    "weatherHeading": "जिले का मौसम",
+    "mandiHeading": "मंडी का भाव",
+    "historyHeading": "बातचीत का विवरण",
+    "samplePhrasesHeading": "नमूना सवाल (माइक न होने पर दबाएं)",
+    "pickersHeading": "फसल और लक्षण का चित्र चुनें",
+    "districtPickerHeading": "अपना जिला चुनें",
+    "cameraHeading": "फसल की फोटो (वैकल्पिक)",
+    "expertHeading": "किसान कॉल सेंटर सहायता"
+  },
+  "weather": {
+    "temperature": "तापमान",
+    "humidity": "नमी",
+    "recentRain": "हाल की बारिश",
+    "wind": "हवा",
+    "upcomingRain": "बारिश की संभावना",
+    "sourceLabel": "स्रोत",
+    "updatedLabel": "समय"
+  },
+  "mandi": {
+    "market": "मंडी",
+    "minPrice": "न्यूनतम",
+    "maxPrice": "अधिकतम",
+    "modalPrice": "प्रचलित भाव",
+    "date": "तारीख",
+    "sourceLabel": "स्रोत"
+  },
+  "support": {
+    "kccDescription": "सरकारी कृषि विशेषज्ञ से निशुल्क बात करें (सुबह 6 से रात 10 बजे तक)।",
+    "kccNumber": "1800-180-1551",
+    "cameraNote": "डेमो: वास्तविक फोटो जांच नहीं की गई है। फोटो स्थानीय विशेषज्ञ को दिखाने में मदद करती है।"
+  },
+  "pickers": {
+    "selectCrop": "1. फसल चुनें",
+    "selectSymptom": "2. लक्षण चुनें",
+    "submitSelection": "चयन पक्का करें"
+  },
+  "crops": {
+    "tomato": "टमाटर",
+    "rice": "धान",
+    "cotton": "कपास",
+    "pulses": "दलहन"
+  },
+  "symptoms": {
+    "yellow_spots": "पीले धब्बे",
+    "leaf_curl": "पत्तों का मुड़ना",
+    "wilting": "पौधा मुरझाना",
+    "brown_spots": "भूरे धब्बे",
+    "yellowing_leaves": "पत्तों का पीला पड़ना",
+    "waterlogging": "जलभराव",
+    "reddening_curling": "पत्तों का लाल होना",
+    "boll_damage": "टिंडों में छेद",
+    "pod_borer": "फली में छेद",
+    "yellow_mosaic": "पीले चकत्ते"
+  },
+  "samples": [
+    "मेरे टमाटर के पौधों में पीले धब्बे हैं और कुछ दिन पहले बारिश हुई थी।",
+    "वारंगल में मेरे धान के पत्तों पर भूरे धब्बे हैं।",
+    "हैदराबाद में टमाटर का भाव क्या है?",
+    "क्या मुझे कल सिंचाई करनी चाहिए?",
+    "खम्मम"
+  ]
+}

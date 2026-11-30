@@ -1,0 +1,134 @@
+{
+  "app": {
+    "title": "Farmer Advisor",
+    "subtitle": "Respectful Voice-First Crop Support",
+    "welcome": "Namaste. Welcome to Farmer Advisor. Please select your language or tap Start.",
+    "startAudioButton": "Tap to Start Voice Assistant",
+    "footerNote": "Prototype agricultural support tool. Always verify urgent field decisions with your local Krishi Vigyan Kendra (KVK)."
+  },
+  "badges": {
+    "demoMode": "DEMO MODE",
+    "live": "LIVE",
+    "simulated": "SIMULATED (DEMO)",
+    "offlineKnowledge": "OFFLINE KNOWLEDGE",
+    "seededKnowledge": "SEEDED PROTOTYPE"
+  },
+  "connection": {
+    "connected": "Connected",
+    "poor": "Poor Connection",
+    "offline": "Offline Mode",
+    "offlineBanner": "You are offline. Basic cached guidance is available, while live weather and mandi prices require a connection."
+  },
+  "language": {
+    "heading": "Choose Your Language",
+    "prompt": "Say Telugu, Hindi or English."
+  },
+  "voice": {
+    "micIdle": "Tap to Speak",
+    "micListening": "Listening...",
+    "micProcessing": "Thinking...",
+    "micSpeaking": "Speaking...",
+    "micUnsupported": "Voice input is not supported in this browser. Please use the large picture buttons below.",
+    "ttsMissingVoice": "Voice audio for this language is not installed on this device. Please read the clear text shown below.",
+    "transcriptLabel": "What you said",
+    "noTranscriptYet": "Tap the large microphone button and speak naturally.",
+    "repeatButton": "Repeat",
+    "stopSpeakingButton": "Stop Speaking",
+    "noiseRetry": "I could not hear you. Please speak closer.",
+    "noiseFallbackIntro": "Let us use simple picture buttons instead. Please tap your crop and symptom."
+  },
+  "prompts": {
+    "askProblem": "Tell me your problem.",
+    "askDistrict": "Which district are you in?",
+    "askPermission": "May I suggest some safe next steps?",
+    "permissionDeclined": "I understand. Would you like me to repeat the details or connect you to an expert?",
+    "confirmSuffix": "Is that correct?",
+    "confirmAskAgain": "Please tell me your crop and problem again.",
+    "lowConfidence": "I am not sure. Can you send a photo, or should I connect you to an agricultural expert?",
+    "adviceIntro": "Here are safe steps to consider. I cannot be certain without seeing your field.",
+    "followUpReady": "You may ask another question, such as about watering, rain, or mandi prices.",
+    "askCropForMandi": "Which crop price would you like to check?",
+    "offlineWeatherUnavailable": "Live weather is unavailable offline. Please check again when connected.",
+    "offlineMandiUnavailable": "Mandi prices require an active connection. Please try again when online."
+  },
+  "buttons": {
+    "yes": "YES",
+    "no": "NO",
+    "newConversation": "New Conversation",
+    "resetSession": "Reset",
+    "clearHistory": "Clear Session",
+    "takePhoto": "Take Photo (Optional)",
+    "retakePhoto": "Retake Photo",
+    "analyzePhotoDemo": "Check Photo (Demo)",
+    "callExpert": "Call Kisan Call Centre",
+    "runDemoScenario": "Run Demo Scenario",
+    "skipPhoto": "Continue Without Photo"
+  },
+  "sections": {
+    "detectedHeading": "Understood Details",
+    "cropLabel": "Crop",
+    "symptomLabel": "Symptom",
+    "districtLabel": "District",
+    "adviceHeading": "Suggested Safe Next Steps",
+    "weatherHeading": "District Weather",
+    "mandiHeading": "Mandi Market Price",
+    "historyHeading": "Session Conversation",
+    "samplePhrasesHeading": "Sample Questions (Tap if mic is unavailable)",
+    "pickersHeading": "Tap Crop and Symptom Pictures",
+    "districtPickerHeading": "Select Your District",
+    "cameraHeading": "Optional Crop Photo",
+    "expertHeading": "Kisan Call Centre Support"
+  },
+  "weather": {
+    "temperature": "Temperature",
+    "humidity": "Humidity",
+    "recentRain": "Recent Rainfall",
+    "wind": "Wind",
+    "upcomingRain": "Rain Chance",
+    "sourceLabel": "Source",
+    "updatedLabel": "Updated"
+  },
+  "mandi": {
+    "market": "Market",
+    "minPrice": "Min",
+    "maxPrice": "Max",
+    "modalPrice": "Modal Price",
+    "date": "Price Date",
+    "sourceLabel": "Source"
+  },
+  "support": {
+    "kccDescription": "Speak directly with a government agricultural expert, free of charge, 6 AM to 10 PM.",
+    "kccNumber": "1800-180-1551",
+    "cameraNote": "DEMO, no real image analysis performed. Photos help you share context with a local expert."
+  },
+  "pickers": {
+    "selectCrop": "1. Select Crop",
+    "selectSymptom": "2. Select Symptom",
+    "submitSelection": "Confirm Selection"
+  },
+  "crops": {
+    "tomato": "Tomato",
+    "rice": "Rice (Paddy)",
+    "cotton": "Cotton",
+    "pulses": "Pulses"
+  },
+  "symptoms": {
+    "yellow_spots": "Yellow Spots",
+    "leaf_curl": "Curling Leaves",
+    "wilting": "Wilting / Drying",
+    "brown_spots": "Brown Spots",
+    "yellowing_leaves": "Pale Yellow Leaves",
+    "waterlogging": "Waterlogging",
+    "reddening_curling": "Reddening Leaves",
+    "boll_damage": "Holes in Bolls",
+    "pod_borer": "Holes in Pods",
+    "yellow_mosaic": "Yellow Patches"
+  },
+  "samples": [
+    "My tomato plants have yellow spots and it rained a few days ago.",
+    "My paddy leaves have brown spots in Warangal.",
+    "What is the tomato price in Hyderabad?",
+    "Should I water tomorrow?",
+    "Khammam"
+  ]
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "crop": "tomato",
+    "symptom": "yellow_spots",
+    "explanations": {
+      "en": "Offline guide: Yellow spots on tomato after rain may be leaf spot. Keep lower spotted leaves clean and ask KVK.",
+      "te": "ఆఫ్‌లైన్ సూచన: వర్షం తర్వాత టమాటాలో పసుపు మచ్చలు ఆకు తెగులు కావచ్చు. పాడైన కింది ఆకులు తీసి కేవీకేను అడగండి.",
+      "hi": "ऑफलाइन सलाह: बारिश के बाद टमाटर में पीले धब्बे पत्ती धब्बा हो सकते हैं। खराब नीचे के पत्ते हटाकर केवीके से पूछें।"
+    },
+    "steps": {
+      "en": [
+        "Remove badly spotted lower leaves safely.",
+        "Avoid spraying before rain.",
+        "Call Kisan Call Centre 1800-180-1551 when connected."
+      ],
+      "te": [
+        "మచ్చలు ఎక్కువగా ఉన్న కింది ఆకులను తొలగించండి.",
+        "వర్షం పడే ముందు పిచికారీ చేయవద్దు.",
+        "నెట్‌వర్క్ వచ్చాక 1800-180-1551 కు కాల్ చేయండి."
+      ],
+      "hi": [
+        "नीचे के अधिक धब्बे वाले पत्ते हटा दें।",
+        "बारिश से पहले छिड़काव न करें।",
+        "नेटवर्क आने पर 1800-180-1551 पर कॉल करें।"
+      ]
+    }
+  },
+  {
+    "crop": "rice",
+    "symptom": "brown_spots",
+    "explanations": {
+      "en": "Offline guide: Brown spots in paddy may be fungal blast. Avoid extra urea and check with KVK.",
+      "te": "ఆఫ్‌లైన్ సూచన: వరిలో గోధుమ మచ్చలు అగ్గితెగులు కావచ్చు. అదనపు యూరియా ఆపి కేవీకేను అడగండి.",
+      "hi": "ऑफलाइन सलाह: धान में भूरे धब्बे झोंका रोग हो सकते हैं। अतिरिक्त यूरिया रोकें और केवीके से पूछें।"
+    },
+    "steps": {
+      "en": [
+        "Pause extra urea application while spots spread.",
+        "Maintain steady shallow field water.",
+        "Consult your local KVK before spraying."
+      ],
+      "te": [
+        "మచ్చలు ఉన్నప్పుడు అదనపు యూరియా వేయవద్దు.",
+        "పొలంలో నీరు తగినంత తక్కువ స్థాయిలో ఉంచండి.",
+        "పిచికారీ ముందు కేవీకే నిపుణులను అడగండి."
+      ],
+      "hi": [
+        "धब्बे फैलने पर अतिरिक्त यूरिया न डालें।",
+        "खेत में हल्का और संतुलित पानी रखें।",
+        "छिड़काव से पहले स्थानीय केवीके से सलाह लें।"
+      ]
+    }
+  },
+  {
+    "crop": "cotton",
+    "symptom": "reddening_curling",
+    "explanations": {
+      "en": "Offline guide: Cotton leaf reddening may be nutrient or sucking pest stress. Check underside of leaves.",
+      "te": "ఆఫ్‌లైన్ సూచన: పత్తి ఆకులు ఎర్రబడటం పోషక లేదా పురుగు ఒత్తిడి కావచ్చు. ఆకుల కింద చూడండి.",
+      "hi": "ऑफलाइन सलाह: कपास के पत्ते लाल होना पोषण या कीट तनाव से हो सकता है। पत्तों के नीचे जांचें।"
+    },
+    "steps": {
+      "en": [
+        "Check leaf undersides for small insects.",
+        "Drain standing rainwater from furrows.",
+        "Consult KVK before applying any spray."
+      ],
+      "te": [
+        "ఆకుల కింది భాగంలో చిన్న పురుగులు చూడండి.",
+        "సాళ్లలో నిలిచిన వర్షపు నీటిని బయటకు పంపండి.",
+        "మందులు వాడే ముందు కేవీకేను సంప్రదించండి."
+      ],
+      "hi": [
+        "पत्तों के नीचे छोटे कीटों की जांच करें।",
+        "कतारों से जमा बारिश का पानी निकालें।",
+        "दवा से पहले केवीके से सलाह लें।"
+      ]
+    }
+  },
+  {
+    "crop": "pulses",
+    "symptom": "pod_borer",
+    "explanations": {
+      "en": "Offline guide: Holes in pulse pods may be pod borer caterpillars. Inspect buds and contact KVK.",
+      "te": "ఆఫ్‌లైన్ సూచన: కంది లేదా పెసర కాయలపై రంధ్రాలు కాయతొలుచు పురుగు కావచ్చు. కేవీకేను సంప్రదించండి.",
+      "hi": "ऑफलाइन सलाह: दलहन की फलियों में छेद इल्ली के कारण हो सकते हैं। कलियां जांचें और केवीके से पूछें।"
+    },
+    "steps": {
+      "en": [
+        "Check ten plants for caterpillars on buds.",
+        "Do not spray before rain or wind.",
+        "Contact Kisan Call Centre 1800-180-1551."
+      ],
+      "te": [
+        "పది మొక్కల మొగ్గలపై పురుగులను గమనించండి.",
+        "వర్షం లేదా గాలి ముందు పిచికారీ చేయవద్దు.",
+        "1800-180-1551 కిసాన్ కాల్ సెంటర్‌కు కాల్ చేయండి."
+      ],
+      "hi": [
+        "दस पौधों की कलियों पर इल्ली की जांच करें।",
+        "बारिश या तेज हवा से पहले छिड़काव न करें।",
+        "किसान कॉल सेंटर 1800-180-1551 पर बात करें।"
+      ]
+    }
+  }
+]

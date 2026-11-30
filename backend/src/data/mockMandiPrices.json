@@ -1,0 +1,112 @@
+[
+  {
+    "crop": "tomato",
+    "cropLabels": { "en": "Tomato", "te": "టమాటా", "hi": "टमाटर" },
+    "districtId": "annamayya",
+    "marketName": { "en": "Madanapalle APMC", "te": "మదనపల్లె మార్కెట్", "hi": "मदनपल्ले मंडी" },
+    "minPrice": 1400,
+    "maxPrice": 2100,
+    "modalPrice": 1750,
+    "unit": "INR / Quintal",
+    "priceDate": "2026-11-30"
+  },
+  {
+    "crop": "tomato",
+    "cropLabels": { "en": "Tomato", "te": "టమాటా", "hi": "टमाटर" },
+    "districtId": "hyderabad",
+    "marketName": { "en": "Bowenpally Market", "te": "బోయిన్‌పల్లి మార్కెట్", "hi": "बोवेनपल्ली मंडी" },
+    "minPrice": 1600,
+    "maxPrice": 2300,
+    "modalPrice": 1950,
+    "unit": "INR / Quintal",
+    "priceDate": "2026-11-30"
+  },
+  {
+    "crop": "tomato",
+    "cropLabels": { "en": "Tomato", "te": "టమాటా", "hi": "टमाटर" },
+    "districtId": "khammam",
+    "marketName": { "en": "Khammam Rythu Market", "te": "ఖమ్మం మార్కెట్", "hi": "खम्मम मंडी" },
+    "minPrice": 1500,
+    "maxPrice": 2050,
+    "modalPrice": 1800,
+    "unit": "INR / Quintal",
+    "priceDate": "2026-11-30"
+  },
+  {
+    "crop": "rice",
+    "cropLabels": { "en": "Rice (Paddy)", "te": "వరి", "hi": "धान" },
+    "districtId": "nalgonda",
+    "marketName": { "en": "Miryalaguda Market", "te": "మిర్యాలగూడ మార్కెట్", "hi": "मिर्यालगुडा मंडी" },
+    "minPrice": 2200,
+    "maxPrice": 2480,
+    "modalPrice": 2340,
+    "unit": "INR / Quintal",
+    "priceDate": "2026-11-30"
+  },
+  {
+    "crop": "rice",
+    "cropLabels": { "en": "Rice (Paddy)", "te": "వరి", "hi": "धान" },
+    "districtId": "east_godavari",
+    "marketName": { "en": "Rajahmundry Market", "te": "రాజమండ్రి మార్కెట్", "hi": "राजमुंदरी मंडी" },
+    "minPrice": 2180,
+    "maxPrice": 2420,
+    "modalPrice": 2300,
+    "unit": "INR / Quintal",
+    "priceDate": "2026-11-30"
+  },
+  {
+    "crop": "cotton",
+    "cropLabels": { "en": "Cotton", "te": "పత్తి", "hi": "कपास" },
+    "districtId": "warangal",
+    "marketName": { "en": "Enumamula Market", "te": "ఏనుమాముల మార్కెట్", "hi": "एनुमामुला मंडी" },
+    "minPrice": 6800,
+    "maxPrice": 7450,
+    "modalPrice": 7150,
+    "unit": "INR / Quintal",
+    "priceDate": "2026-11-30"
+  },
+  {
+    "crop": "cotton",
+    "cropLabels": { "en": "Cotton", "te": "పత్తి", "hi": "कपास" },
+    "districtId": "adilabad",
+    "marketName": { "en": "Adilabad Cotton Yard", "te": "ఆదిలాబాద్ మార్కెట్", "hi": "आदिलाबाद मंडी" },
+    "minPrice": 6750,
+    "maxPrice": 7350,
+    "modalPrice": 7050,
+    "unit": "INR / Quintal",
+    "priceDate": "2026-11-30"
+  },
+  {
+    "crop": "cotton",
+    "cropLabels": { "en": "Cotton", "te": "పత్తి", "hi": "कपास" },
+    "districtId": "guntur",
+    "marketName": { "en": "Guntur Market Yard", "te": "గుంటూరు మార్కెట్", "hi": "गुंटूर मंडी" },
+    "minPrice": 6700,
+    "maxPrice": 7300,
+    "modalPrice": 7000,
+    "unit": "INR / Quintal",
+    "priceDate": "2026-11-30"
+  },
+  {
+    "crop": "pulses",
+    "cropLabels": { "en": "Pulses (Red Gram)", "te": "కందులు", "hi": "अरहर (तूर)" },
+    "districtId": "vikarabad",
+    "marketName": { "en": "Tandur Agricultural Market", "te": "తాండూరు మార్కెట్", "hi": "तांदूर मंडी" },
+    "minPrice": 8400,
+    "maxPrice": 9300,
+    "modalPrice": 8900,
+    "unit": "INR / Quintal",
+    "priceDate": "2026-11-30"
+  },
+  {
+    "crop": "pulses",
+    "cropLabels": { "en": "Pulses (Red Gram)", "te": "కందులు", "hi": "अरहर (तूर)" },
+    "districtId": "kurnool",
+    "marketName": { "en": "Kurnool Market Yard", "te": "కర్నూలు మార్కెట్", "hi": "कर्नूल मंडी" },
+    "minPrice": 8200,
+    "maxPrice": 9100,
+    "modalPrice": 8700,
+    "unit": "INR / Quintal",
+    "priceDate": "2026-11-30"
+  }
+]
